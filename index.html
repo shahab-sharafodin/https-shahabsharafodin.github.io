@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shahab Sharafodin | Hydraulics & Water Engineering</title>
+<style>
+@font-face{font-family:Sans;src:url(font.woff2)}
+*{box-sizing:border-box}
+:root{--paper:#fafaf6;--ink:#112f44;--sub:#435967;--sea:#057571;--rule:#ced9d8;scroll-behavior:smooth;scroll-padding-top:80px}
+.dark{--paper:#102635;--ink:#edf5f5;--sub:#bcd1d9;--sea:#67d8cc;--rule:#375260}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Sans,Arial}
+header,main{width:min(88%,1180px);margin:auto}
+header,nav,.links,.brand{display:flex;align-items:center;gap:26px}
+header{height:82px;justify-content:space-between;background:var(--paper);position:sticky;top:0;z-index:3;border-bottom:1px solid var(--rule)}
+a,button{color:inherit;text-decoration:none;background:none;border:0;cursor:pointer;font:inherit;padding:0}
+.brand{font: bold 21px Georgia;gap:12px}
+.brand span{background:var(--ink);color:var(--paper);border-radius:50%;width:44px;text-align:center;line-height:44px;letter-spacing:-2px;padding-right:2px}
+nav,.links{font-size:15px;font-weight:550}
+nav a:hover,a:hover,summary:hover,nav .active{color:var(--sea)}
+.active{box-shadow:0 2px var(--sea)}
+.links{gap:20px;flex-wrap:wrap}
+.btn{display:inline-flex;gap:14px;align-items:center;background:var(--ink);color:var(--paper);padding:11px 20px;border-radius:6px;transition:.2s}
+.btn:hover{background:var(--sea);color:var(--paper);transform:translateY(-2px)}
+header .btn{padding:8px 16px}
+#theme,#menu{font:25px Arial}
+#menu{display:none}
+section{padding:56px 0 70px;border-bottom:1px solid var(--rule)}
+#about{display:grid;grid-template-columns:52% 48%;align-items:center;padding:76px 0 84px}
+small,figcaption,time{font:600 12px/1.5 monospace;color:var(--sea);letter-spacing:1.6px;text-transform:uppercase}
+small:before{content:'';display:inline-block;width:32px;height:2px;background:currentColor;vertical-align:middle;margin-right:13px}
+h1,h2,h3{font:normal 44px/1.14 Georgia,'Times New Roman',serif;letter-spacing:-1.4px;margin:0 0 25px}
+h1{font-size:clamp(72px,7vw,103px);letter-spacing:-.05em;line-height:.98;margin:22px 0}
+h1 i{color:var(--sea);display:block}
+h3{font-size:26px;letter-spacing:-.55px;line-height:1.25;margin:0 0 10px}
+p{color:var(--sub);margin:10px 0 18px;max-width:70ch}
+#about p{max-width:49ch;font-size:19px;margin:0 6% 27px 0}
+figure{margin:0;text-align:center}
+svg{display:block;width:100%;overflow:visible}
+figcaption{font-size:11px;color:var(--sub);letter-spacing:1px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+article{border-top:1px solid var(--rule);padding:24px 0 12px}
+article time{display:block;margin-bottom:14px}
+article a,.links a:not(.btn),details a{color:var(--sea);border-bottom:1px solid}
+summary{cursor:pointer;font-weight:600}
+details{margin-top:16px}
+#publications article,#cv article{display:grid;grid-template-columns:23% 1fr}
+#cv h3{margin-top:18px}
+#cv article h3{margin-top:0}
+#contact a{overflow-wrap:anywhere}
+@media(max-width:1020px){
+#menu{display:block}nav{display:none;position:absolute;top:100%;width:100%;background:var(--paper);padding:20px;box-shadow:0 10px 15px #0001}nav.show{display:flex;flex-direction:column;gap:14px}
+}
+@media(max-width:760px){
+#about,.grid,#publications article,#cv article{display:block}
+header{height:70px;gap:6px}.brand{font-size:17px;gap:7px}.brand span{width:34px;line-height:34px;font-size:16px}.links{gap:13px;font-size:14px}header .btn{display:none}
+#about,section{padding:44px 0}#about p{margin-right:0;font-size:17px}h1{font-size:min(16vw,86px)}h2{font-size:36px}small{font-size:10px;letter-spacing:1px}figure{margin:30px auto 0;max-width:460px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none}}
+@media print{header,figure,button,.btn,details{display:none!important}#about,.grid{display:block}section,#about{padding:12px 0}body,#about p{font-size:11pt}h1,h1 i{display:inline;font-size:30pt}small{display:block}h2{font-size:20pt;margin-bottom:8px}h3{font-size:14pt}article{break-inside:avoid;padding:9px 0}html.dark{--ink:black;--sub:#333;--sea:#076661;--paper:white}main{width:100%}}
+@media print{@page{size:A4;margin:16mm}main{display:flex;flex-direction:column}#contact{order:-1;position:absolute;top:0;right:0}#contact h2,#contact a:last-child{display:none}#contact .links{font-size:9pt}#contact{padding:0}#about{padding-top:32px}#projects{display:none}#cv{break-before:page}article{padding:6px 0}p{margin:5px 0}#about p{max-width:none;font-size:11pt}}
+@media print{body{line-height:1.32}section{padding:7px 0}article{padding:5px 0}h3{margin-bottom:4px}#cv{line-height:1.8}}
+</style>
+<header><a href="#about" class="brand"><span>SS</span>Shahab Sharafodin</a>
+<nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+<div class="links"><button id="theme" aria-label="Toggle colour theme">☾</button><a class="btn" href="Shahab-Sharafodin-CV.pdf" download>CV ↓</a><button id="menu" aria-expanded="false" aria-label="Navigation menu">☰</button></div></header>
+<main>
+<section id="about"><div><small>Hydraulics &amp; Water Engineering</small>
+<h1>Shahab <i>Sharafodin</i></h1>
+<p>I’m a civil engineer studying how water moves through porous soils and why pipes fail. My work combines laboratory experiments with machine learning to study water supply networks.</p>
+<div class="links"><a class="btn" href="#publications">View publications ↓</a><a href="mailto:shahab.sharafodin20@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/shahab-sharafodin-b8a99a151/">LinkedIn ↗</a></div></div>
+<figure><svg id="flow" viewBox="0 0 520 420" role="img" aria-label="Illustrative streamlines passing between porous grains"><defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="currentColor" opacity=".22"/></pattern><linearGradient id="t"><stop stop-color="#65bfb9"/><stop offset=".58" stop-color="var(--sea)"/><stop offset="1" stop-color="var(--ink)"/></linearGradient></defs><rect x="15" y="12" width="495" height="390" fill="url(#dots)"/></svg><figcaption>Fig. 01 &nbsp; / &nbsp; Flow through porous media</figcaption></figure></section>
+<section id="research"><h2>Research interests</h2><div class="grid">
+<article><time>01 / Fluid mechanics</time><h3>Multiphase flow</h3><p>I’m interested in how non-Newtonian rheology, hysteresis and dynamic capillary effects influence transport in confined porous media.</p></article>
+<article><time>02 / Hydraulics</time><h3>Soil–fluid interaction</h3><p>How does the distribution of grain sizes affect the rate of leakage and the onset of fluidisation beneath a cracked pipe?</p></article>
+<article><time>03 / Machine learning</time><h3>Predictive modelling</h3><p>I study spatial and temporal patterns in failure records and explore data-driven models for nonlinear transport.</p></article></div>
+<details><summary>Research perspective</summary><p>A pipe failure raises questions at two scales. In the laboratory, I can control pressure and crack geometry to study how a leak disturbs the surrounding soil. At the network scale, I can use past failures to identify connections that may need rehabilitation.</p></details></section>
+<section id="publications"><h2>Publications</h2>
+<article><time>2026 · Journal article</time><div><h3>Predictive Rehabilitation of Clean Water Customer Connections Leveraging Machine Learning Algorithms and Failure Time Series Data</h3><p>M. Latifi, <b>S. Sharafodin</b> &amp; M. Gheibi · <i>Water</i> 18(1), 110</p><a href="https://doi.org/10.3390/w18010110">10.3390/w18010110 ↗</a></div></article>
+<article><time>2024 · Journal article</time><div><h3>Experimental Investigation of Leakage Flow Rate and Fluidisation beneath Polyethylene Pipes in Non-Uniform Soils</h3><p><b>S. Sharafodin</b>, M. Latifi &amp; M. Ghodsian · <i>Water</i> 16(8), 1156</p><a href="https://doi.org/10.3390/w16081156">10.3390/w16081156 ↗</a></div></article>
+<article><time>In preparation</time><div><h3>Performance Assessment of Single-Stage Brine-Recycle and Two-Stage Reverse Osmosis Configurations for High-Salinity Groundwater Desalination: A Projection-Based Study</h3></div></article>
+<details><summary>Conference contributions in Persian (3)</summary><p>2022 · A review of river water quality simulation models, Qom University of Medical Sciences.</p><p>2021 · Soil fluidisation and leakage from a longitudinal slot beneath a polyethylene pipe, University of Tehran.</p><p>2017 · Production waste management at Jam Petrochemical, University of Tehran.</p></details></section>
+<section id="projects"><h2>Selected projects</h2><div class="grid">
+<article><time>2023–2025</time><h3>Predicting pipe failures</h3><p>I trained Random Forest, XGBoost and LSTM models on records covering approximately 205,000 service lines and 88,000 failures.</p><a href="https://doi.org/10.3390/w18010110">Read the paper ↗</a></article>
+<article><time>2020–2022</time><h3>Leakage experiments</h3><p>I varied pressure and crack conditions beneath polyethylene pipes to measure discharge and observe fluidisation in non-uniform soils.</p><a href="https://doi.org/10.3390/w16081156">Read the paper ↗</a></article>
+<article><time>Process engineering</time><h3>Water supply and desalination</h3><p>At Sarv Water &amp; Energy, I design hydraulic systems, optimise treatment processes and help manage water infrastructure projects.</p></article></div></section>
+<section id="cv"><h2>Curriculum vitae</h2>
+<article><time>Education</time><div><h3>M.Sc. in Civil Engineering</h3><p>Water and Hydraulic Structures · Tarbiat Modares University, Tehran · 2019–2022</p><p>My thesis examined the effect of soil gradation on fluidisation caused by leakage from a longitudinal crack beneath a polyethylene pipe. Prof. Masoud Ghodsian supervised the work with Dr. Milad Latifi as advisor.</p><h3>B.Sc. in Civil Engineering</h3><p>Water and Wastewater · Shahid Beheshti University, Tehran · 2015–2019</p></div></article>
+<article><time>Research & industry</time><div><p>Process Engineer · Sarv Water &amp; Energy Company · Jan 2022–Present</p><p>Independent Researcher · Machine Learning and Hydraulic Systems · May 2023–Oct 2025</p><p>Research Assistant · Hydraulic Laboratory, Tarbiat Modares University · Sep 2020–Aug 2022</p><p>Engineering Intern · Raymon Company · May–Dec 2018</p></div></article>
+<article><time>Teaching & service</time><div><p>Visiting Lecturer · Alborz University of Medical Sciences · Sep 2021–Present<br>Water network design and simulation with AutoCAD, WaterGEMS and SewerGEMS.</p><p>Teaching Assistant · Computational Hydraulics, Tarbiat Modares University · Feb–May 2021</p><p>Peer reviewer for the Journal of Water Resources Management.</p></div></article>
+<article><time>Skills</time><div><p>Python, NumPy, pandas, Matplotlib, scikit-learn, WaterGEMS, SewerGEMS, HEC-RAS, SWMM, EPANET, ArcGIS, AutoCAD and Excel VBA.</p><p>English (fluent) · Persian (native)</p></div></article>
+<button class="btn" onclick="print()">Print or save as PDF ↓</button></section>
+<section id="contact"><h2>Contact</h2><div class="links"><a href="mailto:shahab.sharafodin20@gmail.com">shahab.sharafodin20@gmail.com ↗</a><a href="https://www.linkedin.com/in/shahab-sharafodin-b8a99a151/">LinkedIn ↗</a><a href="#about">Back to top ↑</a></div></section>
+</main>
+<script>
+const $=s=>document.querySelector(s),nav=$('nav')
+function toggle(on){nav.classList.toggle('show',on);$('#menu').setAttribute('aria-expanded',on)}
+$('#menu').onclick=()=>toggle(!nav.matches('.show'))
+document.addEventListener('click',e=>{if(!e.target.closest('#menu'))toggle(false)})
+document.onkeydown=e=>{if(e.key==='Escape')toggle(false)}
+$('#theme').onclick=()=>document.documentElement.classList.toggle('dark')
+function mark(){let section=[...document.querySelectorAll('section')].filter(s=>s.getBoundingClientRect().top<innerHeight*.37).pop()
+if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)section=$("#contact")
+nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash==='#'+section?.id))}
+onscroll=mark;mark()
+const grains=[[120,150,55],[160,299,38],[254,225,65],[311,89,32],[372,318,44],[420,168,51]]
+let art=''
+for(let i=0;i<76;i++){
+let d=''
+for(let x=0;x<=520;x+=4){
+let y=47+i*4.25+15*Math.sin(x/70+i*.045)
+for(const [a,b,r] of grains){
+let gap=Math.max(0,1-((x-a)/(r*1.65))**2)
+let dist=y-b
+y+=Math.sign(dist)*gap**2*(r+7)*Math.exp(-Math.abs(dist)/(r+8))
+}
+d+=(x?'L':'M')+x+' '+y.toFixed(1)}
+art+='<path d="'+d+'" stroke="url(#t)" stroke-width="1.25" fill="none"/>'
+if(i%4===0&&!matchMedia('(prefers-reduced-motion: reduce)').matches)art+='<circle r="2.3" fill="var(--sea)"><animateMotion dur="'+(6+i%5)+'s" begin="-'+i/3+'s" repeatCount="indefinite" path="'+d+'"/></circle>'
+}
+for(const [x,y,r] of grains)art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="var(--paper)" stroke="var(--sea)"/><circle cx="'+x+'" cy="'+y+'" r="'+(r-4)+'" fill="url(#dots)"/>'
+$('#flow').insertAdjacentHTML('beforeend',art)
+</script></html>
