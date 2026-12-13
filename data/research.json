@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "title": "Multiphase flow",
+      "body": "I’m interested in how non-Newtonian rheology, hysteresis and dynamic capillary effects influence transport in confined porous media.",
+      "label": "01 / Fluid mechanics"
+    },
+    {
+      "title": "Soil–fluid interaction",
+      "body": "How does the distribution of grain sizes affect the rate of leakage and the onset of fluidisation beneath a cracked pipe?",
+      "label": "02 / Hydraulics"
+    },
+    {
+      "title": "Predictive modelling",
+      "body": "I study spatial and temporal patterns in failure records and explore data-driven models for nonlinear transport.",
+      "label": "03 / Machine learning"
+    }
+  ]
+}

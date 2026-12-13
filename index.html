@@ -57,6 +57,7 @@ header{height:70px;gap:6px}.brand{font-size:17px;gap:7px}.brand span{width:34px;
 @media print{header,figure,button,.btn,details{display:none!important}#about,.grid{display:block}section,#about{padding:12px 0}body,#about p{font-size:11pt}h1,h1 i{display:inline;font-size:30pt}small{display:block}h2{font-size:20pt;margin-bottom:8px}h3{font-size:14pt}article{break-inside:avoid;padding:9px 0}html.dark{--ink:black;--sub:#333;--sea:#076661;--paper:white}main{width:100%}}
 @media print{@page{size:A4;margin:16mm}main{display:flex;flex-direction:column}#contact{order:-1;position:absolute;top:0;right:0}#contact h2,#contact a:last-child{display:none}#contact .links{font-size:9pt}#contact{padding:0}#about{padding-top:32px}#projects{display:none}#cv{break-before:page}article{padding:6px 0}p{margin:5px 0}#about p{max-width:none;font-size:11pt}}
 @media print{body{line-height:1.32}section{padding:7px 0}article{padding:5px 0}h3{margin-bottom:4px}#cv{line-height:1.8}}
+img{display:block;width:100%;height:auto;margin-bottom:16px;border-radius:8px}figure img{max-width:380px;margin:auto}p{white-space:pre-line}article,details{overflow-wrap:anywhere}article a,details a,#cv .btn{margin-right:15px}.grid{row-gap:24px}nav{gap:14px} @media(min-width:1021px){header{height:auto;min-height:82px;gap:12px}nav{flex-wrap:wrap;justify-content:center}.brand,.links{flex-shrink:0}nav{font-size:14px}}
 </style>
 <header><a href="#about" class="brand"><span>SS</span>Shahab Sharafodin</a>
 <nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
@@ -117,4 +118,4 @@ if(i%4===0&&!matchMedia('(prefers-reduced-motion: reduce)').matches)art+='<circl
 }
 for(const [x,y,r] of grains)art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="var(--paper)" stroke="var(--sea)"/><circle cx="'+x+'" cy="'+y+'" r="'+(r-4)+'" fill="url(#dots)"/>'
 $('#flow').insertAdjacentHTML('beforeend',art)
-</script></html>
+</script><script src="content.js"></script></html>

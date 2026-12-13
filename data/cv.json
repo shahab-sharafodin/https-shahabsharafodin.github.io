@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "title": "Education",
+      "body": "M.Sc. in Civil Engineering\n\nWater and Hydraulic Structures · Tarbiat Modares University, Tehran · 2019–2022\n\nMy thesis examined the effect of soil gradation on fluidisation caused by leakage from a longitudinal crack beneath a polyethylene pipe. Prof. Masoud Ghodsian supervised the work with Dr. Milad Latifi as advisor.\n\nB.Sc. in Civil Engineering\n\nWater and Wastewater · Shahid Beheshti University, Tehran · 2015–2019"
+    },
+    {
+      "title": "Research & industry",
+      "body": "Process Engineer · Sarv Water & Energy Company · Jan 2022–Present\n\nIndependent Researcher · Machine Learning and Hydraulic Systems · May 2023–Oct 2025\n\nResearch Assistant · Hydraulic Laboratory, Tarbiat Modares University · Sep 2020–Aug 2022\n\nEngineering Intern · Raymon Company · May–Dec 2018"
+    },
+    {
+      "title": "Teaching & service",
+      "body": "Visiting Lecturer · Alborz University of Medical Sciences · Sep 2021–PresentWater network design and simulation with AutoCAD, WaterGEMS and SewerGEMS.\n\nTeaching Assistant · Computational Hydraulics, Tarbiat Modares University · Feb–May 2021\n\nPeer reviewer for the Journal of Water Resources Management."
+    },
+    {
+      "title": "Skills",
+      "body": "Python, NumPy, pandas, Matplotlib, scikit-learn, WaterGEMS, SewerGEMS, HEC-RAS, SWMM, EPANET, ArcGIS, AutoCAD and Excel VBA.\n\nEnglish (fluent) · Persian (native)"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+- name: profile
+  label: Profile & settings
+  type: file
+  path: data/profile.json
+  fields:
+  - name: name
+    required: true
+    label: Name
+    type: string
+  - name: discipline
+    label: Discipline
+    type: string
+  - name: bio
+    label: Bio
+    type: text
+  - name: portrait
+    label: Portrait
+    type: image
+  - name: email
+    label: Email
+    type: string
+  - name: linkedin
+    label: Linkedin
+    type: string
+  - name: scholar
+    label: Scholar
+    type: string
+  - name: resume
+    label: Resume
+    type: file
+  - name: accent
+    label: Accent
+    type: string
+- name: research
+  label: Research interests
+  type: file
+  path: data/research.json
+  fields:
+  - name: entries
+    label: Research interests
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file
+- name: publications
+  label: Publications
+  type: file
+  path: data/publications.json
+  fields:
+  - name: entries
+    label: Publications
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file
+- name: projects
+  label: Projects
+  type: file
+  path: data/projects.json
+  fields:
+  - name: entries
+    label: Projects
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file
+- name: blog
+  label: Blog
+  type: file
+  path: data/blog.json
+  fields:
+  - name: entries
+    label: Blog
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file
+- name: perspectives
+  label: Perspectives
+  type: file
+  path: data/perspectives.json
+  fields:
+  - name: entries
+    label: Perspectives
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file
+- name: gallery
+  label: Gallery
+  type: file
+  path: data/gallery.json
+  fields:
+  - name: entries
+    label: Gallery
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file
+- name: cv
+  label: CV sections
+  type: file
+  path: data/cv.json
+  fields:
+  - name: entries
+    label: CV sections
+    type: object
+    list: true
+    fields:
+    - name: title
+      required: true
+      label: Title
+      type: string
+    - name: label
+      label: Label
+      type: string
+    - name: body
+      label: Body
+      type: text
+    - name: image
+      label: Image
+      type: image
+    - name: link
+      label: Link
+      type: string
+    - name: button
+      label: Button
+      type: string
+    - name: pdf
+      label: Pdf
+      type: file

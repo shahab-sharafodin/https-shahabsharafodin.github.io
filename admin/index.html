@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site management · Shahab Sharafodin</title>
+<style>
+@font-face{font-family:Sans;src:url(../font.woff2)}
+*{box-sizing:border-box}body{background:#fafaf6;color:#112f44;font:16px/1.6 Sans,Arial;width:min(90%,990px);margin:auto}header,section{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid #ccd9d7}a{color:#057571;text-decoration:none}h1{font:normal clamp(40px,6vw,66px) Georgia;letter-spacing:-2px;margin:42px 0 0}p{color:#425965;max-width:65ch}section a{padding:12px 20px;border-radius:6px;color:white;background:#112f44}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:32px 0}main a{background:white;border:1px solid #ced9d8;padding:22px;border-radius:9px;transition:.2s}main a:hover{border-color:#057571;transform:translateY(-3px)}strong{display:block;color:#112f44;font:24px Georgia;margin-bottom:12px}small{float:right}details{margin-bottom:50px}summary{cursor:pointer;font-weight:bold}
+</style>
+<header><b>SS &nbsp; / &nbsp; Shahab Sharafodin</b><a href="../">View website ↗</a></header>
+<h1>Site management</h1>
+<section><p>Edit in Pages CMS with your GitHub account. Saving a change to main publishes it on the public website after GitHub Pages finishes deploying.</p><a id="open" href="https://app.pagescms.org/">Open Pages CMS ↗</a></section>
+<details open style="margin:12px 0"><summary>First visit?</summary><p>Sign in with GitHub. If prompted, install Pages CMS for this website repository only. Select the main branch. Open a section and edit its entries, then save. Files you upload are public and may remain in Git history after removal. Upload only material you can share.</p></details>
+<main></main>
+<script>
+const base='https://app.pagescms.org/github/shahab-sharafodin/https-shahabsharafodin.github.io/main'
+document.querySelector('#open').href=base
+for(const [key,title,desc] of [
+['profile','Profile & settings','Bio, portrait, links, CV PDF and colour'],
+['research','Research interests','Topics and research questions'],
+['publications','Publications','Citations, DOI links and papers'],
+['projects','Projects','Case studies, images and links'],
+['blog','Blog','Articles and updates'],
+['perspectives','Perspectives','Personal notes and reflections'],
+['gallery','Gallery','Images and captions'],
+['cv','CV sections','Education, experience and skills']]){
+ const a=document.createElement('a')
+ a.href=base+'/file/'+key
+ a.innerHTML='<small>↗</small><strong>'+title+'</strong>'+desc
+ document.querySelector('main').append(a)
+}
+</script>
+<details><summary>Editing tips</summary><p>Add or remove items in the Entries list. Empty sections disappear from navigation. Use Label for a year or category, Body for paragraphs, Link for a full HTTPS URL and Button for its caption. Upload a PDF in Profile &amp; settings → Resume to replace the download. Use a six-digit hex colour such as #057571 for Accent.</p></details>
+</html>

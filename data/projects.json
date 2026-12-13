@@ -1,0 +1,23 @@
+{
+  "entries": [
+    {
+      "title": "Predicting pipe failures",
+      "body": "I trained Random Forest, XGBoost and LSTM models on records covering approximately 205,000 service lines and 88,000 failures.",
+      "label": "2023–2025",
+      "link": "https://doi.org/10.3390/w18010110",
+      "button": "Read the paper"
+    },
+    {
+      "title": "Leakage experiments",
+      "body": "I varied pressure and crack conditions beneath polyethylene pipes to measure discharge and observe fluidisation in non-uniform soils.",
+      "label": "2020–2022",
+      "link": "https://doi.org/10.3390/w16081156",
+      "button": "Read the paper"
+    },
+    {
+      "title": "Water supply and desalination",
+      "body": "At Sarv Water & Energy, I design hydraulic systems, optimise treatment processes and help manage water infrastructure projects.",
+      "label": "Process engineering"
+    }
+  ]
+}
