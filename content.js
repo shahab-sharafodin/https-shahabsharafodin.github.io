@@ -45,8 +45,9 @@ if(/^#[a-f0-9]{6}$/i.test(p.accent)){
  document.head.append(style)
 }
 if(url(p.portrait)){
- $('figure').replaceChildren()
+ $('figure').classList.add('portrait')
  photo($('figure'),p.portrait,name)
+ $('figure img').onerror=()=>{ $('figure img').remove(); $('figure').classList.remove('portrait') }
 }
 const cv=url(p.resume)
 if(cv)$('header .btn').href=cv
