@@ -59,28 +59,28 @@ header{height:70px;gap:6px}.brand{font-size:17px;gap:7px}.brand span{width:34px;
 @media print{body{line-height:1.32}section{padding:7px 0}article{padding:5px 0}h3{margin-bottom:4px}#cv{line-height:1.8}}
 img{display:block;width:100%;height:auto;margin-bottom:16px;border-radius:8px}figure img{max-width:380px;margin:auto}p{white-space:pre-line}article,details{overflow-wrap:anywhere}article a,details a,#cv .btn{margin-right:15px}.grid{row-gap:24px}nav{gap:14px} @media(min-width:1021px){header{height:auto;min-height:82px;gap:12px}nav{flex-wrap:wrap;justify-content:center}.brand,.links{flex-shrink:0}nav{font-size:14px}}
 
-figure.portrait{position:relative;display:grid;place-items:center;isolation:isolate}
-.portrait #flow{position:absolute;inset:auto 0;opacity:.48;z-index:-1}
-.portrait figcaption{display:none}
-figure.portrait img{width:63%;max-width:330px;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border:6px solid var(--paper);outline:1px solid var(--rule);border-radius:48% 48% 12px 12px;box-shadow:0 12px 36px #112f441a}
-@media(max-width:760px){
-#about:has(.portrait){display:flex;flex-direction:column-reverse;align-items:stretch}
-figure.portrait{width:100%;margin:0 auto 26px}
-figure.portrait img{width:46%;border-radius:48%}
-.portrait #flow{height:100%}
+@media screen{
+#about{display:block;text-align:center;padding:clamp(28px,4vw,54px) 0}
+#about figure{margin:auto}
+#about figure img{width:clamp(145px,18vw,208px);aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:50%;border:5px solid var(--paper);outline:1px solid var(--rule);margin:0 auto 22px}
+small:before{display:none}
+h1{font-size:clamp(32px,8.8vw,72px);line-height:1.08;margin:10px auto 16px}
+h1 i{display:inline}
+#about p{max-width:65ch;margin:0 auto 24px;text-wrap:pretty}
+#about .links{justify-content:center}
 }
 </style>
 <header><a href="#about" class="brand"><span>SS</span>Shahab Sharafodin</a>
 <nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
 <div class="links"><button id="theme" aria-label="Toggle colour theme">☾</button><a class="btn" href="Shahab-Sharafodin-CV.pdf" download>CV ↓</a><button id="menu" aria-expanded="false" aria-label="Navigation menu">☰</button></div></header>
 <main>
-<section id="about"><div><small>Hydraulics &amp; Water Engineering</small>
+<section id="about"><figure></figure><div><small>Hydraulics &amp; Water Engineering</small>
 <h1>Shahab <i>Sharafodin</i></h1>
 <p>I’m a civil engineer working on water supply and desalination. I study how water leaking from buried pipes displaces the surrounding soil and use machine learning to predict which pipes are likely to fail.
 
 I also teach students how to model water networks.</p>
 <div class="links"><a class="btn" href="#publications">View publications ↓</a><a href="mailto:shahab.sharafodin20@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/shahab-sharafodin-b8a99a151/">LinkedIn ↗</a></div></div>
-<figure><svg id="flow" viewBox="0 0 520 420" role="img" aria-label="Illustrative streamlines passing between porous grains"><defs><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="currentColor" opacity=".22"/></pattern><linearGradient id="t"><stop stop-color="#65bfb9"/><stop offset=".58" stop-color="var(--sea)"/><stop offset="1" stop-color="var(--ink)"/></linearGradient></defs><rect x="15" y="12" width="495" height="390" fill="url(#dots)"/></svg><figcaption>Fig. 01 &nbsp; / &nbsp; Flow through porous media</figcaption></figure></section>
+</section>
 <section id="research"><h2>Research interests</h2><div class="grid">
 <article><time>01 / Fluid mechanics</time><h3>Multiphase flow</h3><p>I’m interested in how non-Newtonian rheology, hysteresis and dynamic capillary effects influence transport in confined porous media.</p></article>
 <article><time>02 / Hydraulics</time><h3>Soil–fluid interaction</h3><p>How does the distribution of grain sizes affect the rate of leakage and the onset of fluidisation beneath a cracked pipe?</p></article>
@@ -114,21 +114,4 @@ function mark(){let section=[...document.querySelectorAll('section')].filter(s=>
 if(scrollY+innerHeight>=document.documentElement.scrollHeight-2)section=$("#contact")
 nav.querySelectorAll('a').forEach(a=>a.classList.toggle('active',a.hash==='#'+section?.id))}
 onscroll=mark;mark()
-const grains=[[120,150,55],[160,299,38],[254,225,65],[311,89,32],[372,318,44],[420,168,51]]
-let art=''
-for(let i=0;i<76;i++){
-let d=''
-for(let x=0;x<=520;x+=4){
-let y=47+i*4.25+15*Math.sin(x/70+i*.045)
-for(const [a,b,r] of grains){
-let gap=Math.max(0,1-((x-a)/(r*1.65))**2)
-let dist=y-b
-y+=Math.sign(dist)*gap**2*(r+7)*Math.exp(-Math.abs(dist)/(r+8))
-}
-d+=(x?'L':'M')+x+' '+y.toFixed(1)}
-art+='<path d="'+d+'" stroke="url(#t)" stroke-width="1.25" fill="none"/>'
-if(i%4===0&&!matchMedia('(prefers-reduced-motion: reduce)').matches)art+='<circle r="2.3" fill="var(--sea)"><animateMotion dur="'+(6+i%5)+'s" begin="-'+i/3+'s" repeatCount="indefinite" path="'+d+'"/></circle>'
-}
-for(const [x,y,r] of grains)art+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="var(--paper)" stroke="var(--sea)"/><circle cx="'+x+'" cy="'+y+'" r="'+(r-4)+'" fill="url(#dots)"/>'
-$('#flow').insertAdjacentHTML('beforeend',art)
 </script><script src="content.js"></script></html>
